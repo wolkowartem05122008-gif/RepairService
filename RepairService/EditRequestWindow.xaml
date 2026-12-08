@@ -1,0 +1,14 @@
+<Window x:Class="RepairService.EditRequestWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Title="Редактирование заявки" Height="720" Width="760" MinHeight="650" MinWidth="700">
+ <Grid Margin="30"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+  <StackPanel><TextBlock x:Name="txtHeading" Text="Редактирование заявки" FontSize="25" FontWeight="Bold"/><TextBlock Text="Изменения будут сохранены в карточке и истории работ" Foreground="#718096" Margin="0,5,0,22"/></StackPanel>
+  <ScrollViewer Grid.Row="1"><StackPanel>
+   <TextBlock Text="Описание проблемы *" FontWeight="SemiBold"/><TextBox x:Name="txtProblem" Height="95" AcceptsReturn="True" TextWrapping="Wrap"/>
+   <TextBlock Text="Оборудование *" FontWeight="SemiBold"/><ComboBox x:Name="cmbEquipment"/>
+   <TextBlock Text="Программное обеспечение" FontWeight="SemiBold"/><ComboBox x:Name="cmbSoftware"/>
+   <TextBlock Text="Статус *" FontWeight="SemiBold"/><ComboBox x:Name="cmbStatus"/>
+   <TextBlock Text="Ответственный специалист *" FontWeight="SemiBold"/><ComboBox x:Name="cmbSpecialist"/>
+   <TextBlock Text="Комментарий к выполненной работе" FontWeight="SemiBold"/><TextBox x:Name="txtComment" Height="65" AcceptsReturn="True" TextWrapping="Wrap"/>
+  </StackPanel></ScrollViewer>
+  <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,18,0,0"><Button Content="Отмена" Style="{StaticResource SecondaryButton}" IsCancel="True"/><Button Content="Сохранить изменения" Click="BtnSave_Click"/></StackPanel>
+ </Grid>
+</Window>
